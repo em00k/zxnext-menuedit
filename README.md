@@ -1,6 +1,12 @@
 
-MenuEdit 1.40 for the ZX Spectrum Next 
+MenuEdit 1.41 for the ZX Spectrum Next 
 --------------------------------------
+
+Version 1.41 : 23/11/26
+
+  - FIXED : Quit Program reset the machine instead of returning to BASIC
+  - FIXED : SPACE in the file browser used the last file name again
+  - FIXED : Long file names and cfg lines overwrote program memory
 
 Version 1.40 : 16/03/23 
 

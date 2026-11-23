@@ -39,6 +39,13 @@ NO WARRANTIES!
 	FIXED : Auto name from a file
 	ADDED : Shortcuts on menus 1-8 etc 
 	ADDED : Space to exit menu
+
+1.41	FIXED : Quit Program reset the machine instead
+	of returning to BASIC
+	FIXED : SPACE in the file browser used the last
+	file name again
+	FIXED : Long file names and cfg lines overwrote
+	program memory
 	
 	
 	
